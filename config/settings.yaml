@@ -1,0 +1,20 @@
+# X 动态抓取配置
+x_username: "RuiRen457893"  # 你的 X 用户名（用于读取 following 列表）
+
+# 路径
+cookies_path: "data/cookies.json"
+output_dir: "output"
+log_dir: "logs"
+
+# 抓取参数
+max_scroll_per_user: 5        # 每个用户页面最多滚动次数
+scroll_pause_sec: 3.0         # 滚动后等待秒数（基础值，实际会加随机量）
+delay_between_users: [5, 12]  # 用户间随机延迟区间（秒）—— 保守策略防封号
+max_following_to_fetch: 50    # 最多抓取多少个关注用户
+
+# 重试
+retry_max_attempts: 3
+retry_backoff_base: 5
+
+# 浏览器
+headless: true
